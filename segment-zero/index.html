@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Segment Zero · Beep production route</title><link rel="stylesheet" href="../gallery.css?v=4.8.1"><style>main{max-width:900px;margin:3rem auto;padding:0 24px}video{display:block;width:min(100%,430px);margin:2rem auto;border-radius:18px;background:#111}pre{overflow:auto;padding:18px;background:#e9ecdf;border-radius:12px;line-height:1.7}h1{font-size:clamp(2rem,6vw,4rem)}p,li{line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}a{color:#31542b}</style></head><body><main>
+<a href="../">← Beep Video Creator</a><p class="eyebrow">NATIVE 3D STORY FILMS</p><h1>Segment Zero</h1>
+<p>Inked puppet characters, detailed 3D places, moving cameras and expressive acting. This new Beep story follows a railway worker discovering what makes a signal clear.</p>
+<video controls playsinline preload="metadata" poster="../media/segment-zero-beep-30s.jpg" aria-label="Segment Zero 30-second Beep demo"><source src="../media/segment-zero-beep-30s.mp4" type="video/mp4"></video>
+<p><strong>30 seconds · 1080×1920 original · 30 fps.</strong> This page uses a lighter 720p preview. The film was rendered through the native engine at full quality on an Apple M5. It uses local narration and original synthesized sound; word timings are estimated.</p>
+<div class="actions"><a class="primary" href="../?view=selected&amp;ids=segment-zero%2Fstory">Choose this style ↗</a><a class="quiet" href="https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.1/Beep-Segment-Zero-30s.mp4">Download 1080p demo ↗</a><a class="quiet" href="https://github.com/magnitudecontact-eng/beep-video-creator-public/releases/download/v4.8.1/beep-video-creator-v4.8.1.skill">Download updated skill ↗</a></div>
+<h2>Use it on a new installation</h2><p>Bring your own <strong>Segment Zero 1.2.0 ZIP</strong>, plus Python 3.11+, Node 20+, Chrome and FFmpeg. The Beep installer verifies all 462 original files, then discovers the full local library: 104 asset groups, 87 characters, 76 materials and 42 skies. No private Beep GitHub access is required. The native pack is supplied by you; it is not downloaded from this public gallery.</p>
+<pre>python scripts/segment-zero.py select
+python scripts/segment-zero.py install --archive /path/to/segment-zero-style-1.2.0.zip
+python scripts/segment-zero.py status
+python scripts/segment-zero.py catalog --query railway
+python scripts/segment-zero.py setup --project /path/to/channel --font --dependencies
+python scripts/segment-zero.py doctor --project /path/to/channel</pre>
+<p>The first command selects the treatment before setup and clearly reports whether the assets are ready. Install uses an isolated companion cache and verifies the archive and every file. Existing complete installations are reused; customized channel engines and episodes are preserved by the additive setup route.</p>
+<h2>Make a new film</h2><p>Use the pack’s original story, reference, cast, camera, lighting, sound and review guides. Copy the engine per episode, choose the modules for your story, then adapt the content and inspect the encoded result. The demo proves one native production route; it does not certify every world, provider or operating system.</p>
+<p><a href="https://codedshorts.com/segment-zero">Original Segment Zero product ↗</a> · <a href="https://github.com/magnitudecontact-eng/beep-video-creator-public">Beep skill and setup documentation ↗</a></p>
+</main></body></html>
